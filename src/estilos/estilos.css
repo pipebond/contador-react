@@ -1,0 +1,12 @@
+button {
+  font-size: 15px;
+  width: 150px;
+  border-radius: 15px;
+  gap: 5px;
+  margin: 5px;
+  font-family: roboto, sans-serif;
+  font-weight: bold;
+  border: 2px solid green;
+  cursor: pointer;
+  height: 50px;
+}
